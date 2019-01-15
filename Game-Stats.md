@@ -1,4 +1,5 @@
 ## How to get the game stats of a player
+Scroll to the section for your game.
 
 ## Steam
 
