@@ -7,6 +7,7 @@ But how do I actually use it?
 Have a look at the right and select a subject.
 
 
+
 ## Features
 
 * Play music
@@ -26,6 +27,11 @@ Have a look at the right and select a subject.
     * Steam
     * CS:GO
     * More Coming Soon!
+
+* User Info
+    * Get info about a user
+    * Get info about the current server
+    * Get info about this bot
 
 * Other
     * Roll a Dice
