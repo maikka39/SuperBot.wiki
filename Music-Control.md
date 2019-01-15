@@ -1,6 +1,6 @@
 ## How to control your music
 
-Supported site can be found in the [list of supported sites](https://rg3.github.io/youtube-dl/supportedsites.html)
+### Commands
 
 | Function     	| Command            	| Alias                        	|
 |--------------	|--------------------	|------------------------------	|
@@ -12,3 +12,6 @@ Supported site can be found in the [list of supported sites](https://rg3.github.
 | Resume       	| `resume`           	|                              	|
 | Skip Song    	| `skip`             	| `s`                          	|
 | See Queue    	| `queue`            	| `q`                          	|
+
+### Supported Sites
+Supported site can be found in the [list of supported sites](https://rg3.github.io/youtube-dl/supportedsites.html)
