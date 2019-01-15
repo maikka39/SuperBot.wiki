@@ -1,4 +1,4 @@
-# How to get the game stats of a player
+## How to get the game stats of a player
 
 ## Steam
 
