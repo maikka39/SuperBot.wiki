@@ -1,4 +1,4 @@
-## How to control your music:
+## How to control your music
 
 Supported site can be found in the [list of supported sites](https://rg3.github.io/youtube-dl/supportedsites.html)
 
