@@ -1,5 +1,7 @@
 # Navigation
 
+## Home
+
 [Home](https://github.com/maikka39/SuperBot/wiki)  
 
 ## Subjects
