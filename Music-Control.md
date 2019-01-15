@@ -1,6 +1,6 @@
-# How to control your music
+## How to control your music
 
-## Commands
+### Commands
 
 | Function     	| Command            	| Alias                        	|
 |--------------	|--------------------	|------------------------------	|
