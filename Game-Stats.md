@@ -8,4 +8,5 @@ Scroll to the section for your game.
 | Function       	| Command          	| Alias 	|
 |----------------	|------------------	|-------	|
 | Get steam info 	| `steam [id/url]` 	|       	|
+| Get most played games	| `addicted [id/url]` 	|       	|
 
